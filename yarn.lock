@@ -2,55 +2,67 @@
 # yarn lockfile v1
 
 
-"@ast-grep/cli-darwin-arm64@0.45.3":
-  version "0.45.3"
-  resolved "https://registry.yarnpkg.com/@ast-grep/cli-darwin-arm64/-/cli-darwin-arm64-0.45.3.tgz#ccad48c654c0ddbdbd2a95f3701fc8150b445791"
-  integrity sha512-6RZg4gRMJcSJtEJuaW5z33qfwXD7kRDGZ0T0dTxVxsLSw5BkeAjR8REysxUwPWZn+oOkzPyZ3y7/qNnSI/diIA==
+"@ast-grep/cli-darwin-arm64@0.51.4":
+  version "0.51.4"
+  resolved "https://registry.yarnpkg.com/@ast-grep/cli-darwin-arm64/-/cli-darwin-arm64-0.51.4.tgz#aba66d9a9806c3e336c950a5aee2fd6582f8e87d"
+  integrity sha512-/klHzn3HzYzMj0bNNbSeeWpb9smLIrUnFY2BP6nZ3hxqIqYE49MxYmoGy4u7uB0DLQuT0Yx0pcf0spbVTGQMfg==
 
-"@ast-grep/cli-darwin-x64@0.45.3":
-  version "0.45.3"
-  resolved "https://registry.yarnpkg.com/@ast-grep/cli-darwin-x64/-/cli-darwin-x64-0.45.3.tgz#efb2074c7b547861d14ba6ae7f0767b051d3730e"
-  integrity sha512-4z6ZknTMSlTirQuJ4xihXoLfG7YwAOxFCqkKuGAxAiP+K70zivib8R19vUoFJDy4s+rjyGNDdrm45/ClC5tITQ==
+"@ast-grep/cli-darwin-x64@0.51.4":
+  version "0.51.4"
+  resolved "https://registry.yarnpkg.com/@ast-grep/cli-darwin-x64/-/cli-darwin-x64-0.51.4.tgz#734d45b1bf296dbedd1c55a413f161f4ec6b46c6"
+  integrity sha512-Yczr579jltRSIKEs0oyFdgYQH5bFARc+GXuYCmGcWEy9Se5Oze1PoLC7ala7YQSEdZryTXuN9NyA0YgNL6LG4w==
 
-"@ast-grep/cli-linux-arm64-gnu@0.45.3":
-  version "0.45.3"
-  resolved "https://registry.yarnpkg.com/@ast-grep/cli-linux-arm64-gnu/-/cli-linux-arm64-gnu-0.45.3.tgz#4d7e2ae3171f2638381bf0a0a8bc351fb4dff781"
-  integrity sha512-T/N+Fl/pMqNjuyPV9PbTSR2bTlZrLKiCyHzJax6QNaOOVviXjEscROrAc6c0lFfc+Z07gW7Rt3oZKZdLEExutQ==
+"@ast-grep/cli-linux-arm64-gnu@0.51.4":
+  version "0.51.4"
+  resolved "https://registry.yarnpkg.com/@ast-grep/cli-linux-arm64-gnu/-/cli-linux-arm64-gnu-0.51.4.tgz#d0031092975d06319867a12fccef3ad1e008f349"
+  integrity sha512-uH7zbywaP/r9/LtDLvvEJHz1oxZcBroUbfVxF3+SNvBekDreaph8huPzabUCbwumzkc5DALOa9dEY7ojVDp61Q==
 
-"@ast-grep/cli-linux-x64-gnu@0.45.3":
-  version "0.45.3"
-  resolved "https://registry.yarnpkg.com/@ast-grep/cli-linux-x64-gnu/-/cli-linux-x64-gnu-0.45.3.tgz#247fba68759399ed4fdb3bb3e6c8a91bebc80d20"
-  integrity sha512-HbxIy6tZa8zn4J2hG8KVIo9n4+INAgVB8l2DyHqYxGKxnod8u2B4hfTGxbMm+BjBvYxKW4oGLZtYqInMyxidyQ==
+"@ast-grep/cli-linux-arm64-musl@0.51.4":
+  version "0.51.4"
+  resolved "https://registry.yarnpkg.com/@ast-grep/cli-linux-arm64-musl/-/cli-linux-arm64-musl-0.51.4.tgz#a1037120a648f952cfe7d93d400291d07965f2fe"
+  integrity sha512-pqBQoFpwTx86l03pdX1Jv1QoiXrgNeDk7t260IpQc+oxipcCriBI61wmNdo0dXa/yZQEEbVeEFM2gtM5n1uZMQ==
 
-"@ast-grep/cli-win32-arm64-msvc@0.45.3":
-  version "0.45.3"
-  resolved "https://registry.yarnpkg.com/@ast-grep/cli-win32-arm64-msvc/-/cli-win32-arm64-msvc-0.45.3.tgz#2187d1b2721dd89d2944de42ce7508951ff2ec63"
-  integrity sha512-X0+81Mgr8zsH6hu4Pqdr5h1IyAFUWbKS1PMkKT6awYiiTo/1uhVM/6WzJ+ohOQPmMTyt4poyyg46u2E4WzKECg==
+"@ast-grep/cli-linux-x64-gnu@0.51.4":
+  version "0.51.4"
+  resolved "https://registry.yarnpkg.com/@ast-grep/cli-linux-x64-gnu/-/cli-linux-x64-gnu-0.51.4.tgz#b90d6e1767b830d20b3d8f6b549eb0dba29fec1a"
+  integrity sha512-dWRpL4D0prxUsI8EeIl6UhycdooMkOybGPkOU2FjzSkWBWAJzUwM8zMM4j0HxaJSjsnjDQZpB5yhC2/s++eZZw==
 
-"@ast-grep/cli-win32-ia32-msvc@0.45.3":
-  version "0.45.3"
-  resolved "https://registry.yarnpkg.com/@ast-grep/cli-win32-ia32-msvc/-/cli-win32-ia32-msvc-0.45.3.tgz#6ee1fb014ab7c0dc15d335ffa026c12ed353bce4"
-  integrity sha512-W4H27lU/xzzIOvRo4vDTjzq91PioLCjupR7jLmLVkAqAkX2YiNRixf8NjMcQgzAgr33jUsMlyutiTElLgi1O9g==
+"@ast-grep/cli-linux-x64-musl@0.51.4":
+  version "0.51.4"
+  resolved "https://registry.yarnpkg.com/@ast-grep/cli-linux-x64-musl/-/cli-linux-x64-musl-0.51.4.tgz#b2bed5b09bca4b7ab3abfd2f991a84fcf8152418"
+  integrity sha512-OuXd7XRgRJO0D4UEjQehDvcINVDTufpzzcl31V8xuyFJIMSWDOom8wChSjKMhiJ1QhKVSGYSKdhIfbLmVC66sg==
 
-"@ast-grep/cli-win32-x64-msvc@0.45.3":
-  version "0.45.3"
-  resolved "https://registry.yarnpkg.com/@ast-grep/cli-win32-x64-msvc/-/cli-win32-x64-msvc-0.45.3.tgz#13b688a1091cb7d438a911aab04e140b4d7bb2a7"
-  integrity sha512-UZrpVbjLQqQIRxWqeMcwyLSIhlDZyhYb8SinssM38Oo6mEB2jMfHCEoigay9UOZTfUR268n72BBV48nW2h+QwA==
+"@ast-grep/cli-win32-arm64-msvc@0.51.4":
+  version "0.51.4"
+  resolved "https://registry.yarnpkg.com/@ast-grep/cli-win32-arm64-msvc/-/cli-win32-arm64-msvc-0.51.4.tgz#0ad5fb66d252f8e8b3a1629541f1bbada7bb6e11"
+  integrity sha512-kLgkUItG7dnF224qaMfdQgYhv7Vb8EZbmVNNY/NzYm683ZlznQyrI9vPZRPiYNrzP4gt8rGYTxuOC+DZW2QNSA==
 
-"@ast-grep/cli@0.45.3":
-  version "0.45.3"
-  resolved "https://registry.yarnpkg.com/@ast-grep/cli/-/cli-0.45.3.tgz#ea4221d3fbfc61741b5a86b655c1635ad8eae9ce"
-  integrity sha512-Cm07SHb8Q8dJfAQhrPOveAGuuzznmf6IjQa2+0Yvjt8Qfo+XIVbEIo0Prng+UDVMlaCS/FkF2eA8M3F6z4+0Wg==
+"@ast-grep/cli-win32-ia32-msvc@0.51.4":
+  version "0.51.4"
+  resolved "https://registry.yarnpkg.com/@ast-grep/cli-win32-ia32-msvc/-/cli-win32-ia32-msvc-0.51.4.tgz#4801ddaae692bd4d9b31708965cdc757e0d81800"
+  integrity sha512-mrAgQBsvxDY2hv+OT9aSgqVs62QbFnrfX9WU6riBaLydVLaoOEpOtiINL1UVwmQYUJdCK+XhSl8Th38g59lfkw==
+
+"@ast-grep/cli-win32-x64-msvc@0.51.4":
+  version "0.51.4"
+  resolved "https://registry.yarnpkg.com/@ast-grep/cli-win32-x64-msvc/-/cli-win32-x64-msvc-0.51.4.tgz#8816bd399b6d7850a4ab660a067abb74efc9b93b"
+  integrity sha512-knC9sUiwNvWTRNCGuJUMN0Is4Yr2c8r5nysV7T+2epex6GQFI0Bmpm/7p8N05LbzIYmkfby/DP05QdzyqCkaYA==
+
+"@ast-grep/cli@0.51.4":
+  version "0.51.4"
+  resolved "https://registry.yarnpkg.com/@ast-grep/cli/-/cli-0.51.4.tgz#194b7995921789299154ecce376f749449541086"
+  integrity sha512-Jnqs7W9VJ/XjlVD5lyYdRY8hM/MwSVh4Fyq42IljTnnKdFOaadrWn4LrqnfUhwMEzgX+eOV29Yf1qHZFCSsJWg==
   dependencies:
     detect-libc "2.1.2"
   optionalDependencies:
-    "@ast-grep/cli-darwin-arm64" "0.45.3"
-    "@ast-grep/cli-darwin-x64" "0.45.3"
-    "@ast-grep/cli-linux-arm64-gnu" "0.45.3"
-    "@ast-grep/cli-linux-x64-gnu" "0.45.3"
-    "@ast-grep/cli-win32-arm64-msvc" "0.45.3"
-    "@ast-grep/cli-win32-ia32-msvc" "0.45.3"
-    "@ast-grep/cli-win32-x64-msvc" "0.45.3"
+    "@ast-grep/cli-darwin-arm64" "0.51.4"
+    "@ast-grep/cli-darwin-x64" "0.51.4"
+    "@ast-grep/cli-linux-arm64-gnu" "0.51.4"
+    "@ast-grep/cli-linux-arm64-musl" "0.51.4"
+    "@ast-grep/cli-linux-x64-gnu" "0.51.4"
+    "@ast-grep/cli-linux-x64-musl" "0.51.4"
+    "@ast-grep/cli-win32-arm64-msvc" "0.51.4"
+    "@ast-grep/cli-win32-ia32-msvc" "0.51.4"
+    "@ast-grep/cli-win32-x64-msvc" "0.51.4"
 
 "@esbuild/android-arm@0.15.13":
   version "0.15.13"
